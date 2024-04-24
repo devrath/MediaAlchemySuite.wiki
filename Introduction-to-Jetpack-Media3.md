@@ -35,4 +35,26 @@
 * It handles media buffering.
 
 ### `Media Session`
-![player1](https://github.com/devrath/MediaAlchemySuite/assets/1456191/0d90e2e5-fc8f-42da-96ba-d04dd9bb37f6)
+![player2](https://github.com/devrath/MediaAlchemySuite/assets/1456191/a3ec92f5-cb1a-4a49-b049-2d27f3b0a135)
+
+#### `Media Controller`
+
+#### `Media Browser`
+
+#### `Media Session Service`
+
+#### `Media Library Service`
+
+#### `Media Session`
+
+
+
+
+
+
+
+
+
+
+
+
