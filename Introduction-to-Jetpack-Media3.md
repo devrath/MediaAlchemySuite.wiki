@@ -13,39 +13,51 @@
 
 </div>
 
-### `Primary Distinction`
+### `Media Controller`
+* It is a class that is used to send commands from outside the app.
+* Example is `other app` or the `system itself`.
+* The commands are sent to the `underlying player` of the associated `media session`.
+* `MediaController` class implements the `player` interface.
+* When we call a method, The command gets sent to the associated `media-session`.
+* Client apps like `google assistant`, use the `media-controller` to control the playback in the media session.
+
+### `Media Browser`
+* It allows the user to navigate through the media in the app and select which item to play.
+* `MediaBrowser` implements both `Player` and the `MediaController` interfaces.
+* Client app such as `AndroidAuto` implements `MediaBrowser`. 
+
+### `Media Session`
+![player2](https://github.com/devrath/MediaAlchemySuite/assets/1456191/a3ec92f5-cb1a-4a49-b049-2d27f3b0a135)
+
+
+### `Media Session Service`
+
+### `Media Library Service`
+
+### `Media Session`
+
+## `Primary Distinction`
 * The primary distinction that separates `media3` from the rest of the APIs is that there is no longer the need for connectors between components.
 * The media session class takes any class that implements the `player` interface.
 * Both the `exo-player` and the `media-controller` implement the `interface`. This facilitates simpler interaction between the components.
 
-### `The Media Player`
+## `The Media Player`
 * Media player is a component of your app that allows the playback of media files.
 
 ![player drawio](https://github.com/devrath/MediaAlchemySuite/assets/1456191/3cc0043b-73bd-48fb-80c7-fa95c4196a70)
 
-#### `Player`
+### `Player`
 * It is an interface that defines the higher-level capabilities of a player.
 * Capability includes the ability to `pause`, `play`, and `seek`.
 * The `jetpack-media-3` provides a `player` interface. This defines the functionality of `play`, `pause`, `seek`, etc.
 * It is implemented by several components like `MediaSession`, and `MedaiController`.
-#### `ExoPlayer`
+### `ExoPlayer`
 * It is the default implementation of the `player` interface in `media3`.
 * We know that a media player is an app-level component that allows the playback of audio and video files.
 * It adds additional properties like support for `streaming protocols`, default `audio` and `video` renderers.
 * It handles media buffering.
 
-### `Media Session`
-![player2](https://github.com/devrath/MediaAlchemySuite/assets/1456191/a3ec92f5-cb1a-4a49-b049-2d27f3b0a135)
 
-#### `Media Controller`
-
-#### `Media Browser`
-
-#### `Media Session Service`
-
-#### `Media Library Service`
-
-#### `Media Session`
 
 
 
