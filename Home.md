@@ -2,3 +2,4 @@
 * [`Media‐3 Playback Components`](https://github.com/devrath/MediaAlchemySuite/wiki/Media%E2%80%903-Playback-Components)
 * [`How traditional Media App Works and its problems`](https://github.com/devrath/MediaAlchemySuite/wiki/How-Traditional-media-app-works)
 * [`Solution to traditional approach`](https://github.com/devrath/MediaAlchemySuite/wiki/Solution-to-traditional-approach)
+* [`Implementing important playback use-cases using media-3`](https://github.com/devrath/MediaAlchemySuite/wiki/Implementing-important-playback-use%E2%80%90cases-using-media%E2%80%903)
