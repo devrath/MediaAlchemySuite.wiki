@@ -28,11 +28,15 @@
 
 ### `Media Session`
 ![player2](https://github.com/devrath/MediaAlchemySuite/assets/1456191/a3ec92f5-cb1a-4a49-b049-2d27f3b0a135)
-
+* Media session allows your `app` to interact with the `player` whether it's an audio or a video player.
+* They advertise the media playback externally and receive commands from external sources.
+* In the `media3` we need a `player` to execute commands and retrieve the current state.
 
 ### `Media Session Service`
+* It holds the `Player` and the `PlayerSession` in a separate service to facilitate background playback.
 
 ### `Media Library Service`
+* It is similar to `media session service` but instead it will hold the additional API's to serve your content library to media apps.
 
 ### `Media Session`
 
