@@ -22,6 +22,9 @@ _**Basically to control your playback from many different contexts**_
  
 ## Challenge involved in interaction
 There were a lot of libraries involved 
+
+<div align="center">
+
 | `androidx-media2` | `com.google.android.exoplayer` |
 | ----------------- | ------------------------------ |
 | `media2-player`   |   `media2-core`                |
@@ -29,6 +32,10 @@ There were a lot of libraries involved
 | `media2-session`  |   `media2-mediasession`        |
 | `media2-common`   |   `media2-common`              |
 |                   |   `media2-dash`                |
+
+</div>
+
+
 
 
 
