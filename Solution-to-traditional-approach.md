@@ -16,8 +16,19 @@ _**Basically to control your playback from many different contexts**_
 </div>
 
 * After `Android-11` your media will be reflected on the notification bar as `media control box`.
-* It can display `meta data` and `playback controls` in the quick settings panel.
-* Users can control their media using `wear-os using notification`, `voice-enabled-commands using google assistant`, `etc`.
+* It can display `metadata` and `playback controls` in the quick settings panel.
+* Users can control their media using `wear-os using notification`, `voice-enabled commands using google assistant`, `etc`.
 * Basically to control your playback from many different contexts.
  
 ## Challenge involved in interaction
+There were a lot of libraries involved 
+| `androidx-media2` | `com.google.android.exoplayer` |
+| ----------------- | ------------------------------ |
+| `media2-player`   |   `media2-core`                |
+| `media2-widget`   |   `media2-ui`                  |
+| `media2-session`  |   `media2-mediasession`        |
+| `media2-common`   |   `media2-common`              |
+|                   |   `media2-dash`                |
+
+
+
