@@ -1,4 +1,10 @@
+* [`About`]()
+* [`Primary Distinction`]()
 
+
+
+
+# `About`
 * Using the `Jetpack-media3` we can provide a rich audio and video experience
 * The `media-3` offers 
   * Simple Architecture.
@@ -8,7 +14,7 @@
 
 
 
-## `Primary Distinction`
+# `Primary Distinction`
 * The primary distinction that separates `media3` from the rest of the APIs is that there is no longer the need for connectors between components.
 * The media session class takes any class that implements the `player` interface.
 * Both the `exo-player` and the `media-controller` implement the `interface`. This facilitates simpler interaction between the components.
