@@ -1,1 +1,23 @@
-.
+<div align="center">
+<img width="700" alt="overview" src="https://github.com/devrath/MediaAlchemySuite/assets/1456191/47448b82-f5f4-451a-ace4-17eeb19654ad">
+</div>
+
+## Adding a Media Session
+Connecting your player to a media session allows you 
+  * To expose what you are currently playing.
+  * Allows you to control your player from outside your app.
+
+## What benefits of other integration this provides
+
+_**Basically to control your playback from many different contexts**_
+
+<div align="center">
+<img width="500" alt="overview" src="https://github.com/devrath/MediaAlchemySuite/assets/1456191/0060afce-f8f2-4a7b-b674-34881dbf36ab">
+</div>
+
+* After `Android-11` your media will be reflected on the notification bar as `media control box`.
+* It can display `meta data` and `playback controls` in the quick settings panel.
+* Users can control their media using `wear-os using notification`, `voice-enabled-commands using google assistant`, `etc`.
+* Basically to control your playback from many different contexts.
+ 
+## Challenge involved in interaction
