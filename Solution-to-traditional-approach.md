@@ -35,7 +35,23 @@ There were a lot of libraries involved
 
 </div>
 
+* Observe there are 2-players, 2-widgets, `2-sessions`, `2-common` libraries.
+* Lot of duplicated code.
+* Each with limitations and advantages makes it difficult to know what to use when it comes to compatibility issues.
 
 
+## Solution to Challenge involved in interaction
 
+<div align="center">
 
+| `androidx-media3` | 
+| ----------------- |
+| `media3-exoplayer`| 
+| `media3-ui`       |
+| `media3-session`  | 
+| `media3-common`   |
+| `media2-dash`     |
+
+</div>
+
+* As a result one cohesive block of libraries is provided to avoid confusion, compatibility, and a simpler approach.
