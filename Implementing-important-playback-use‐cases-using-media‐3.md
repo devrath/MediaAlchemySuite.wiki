@@ -53,6 +53,13 @@
 * Here also observe we have two connectors
   * Between `Player` and `MediaSession`
   * Between `UI` and `MediaController`
-* so communication between the components is more complicated since lot of code is involved and might lead to bugs
+* so communication between the components is more complicated since a lot of code is involved and might lead to bugs
 
+### `What changed in Media-3`
 
+<div align="center">
+<img width="700" alt="overview" src="https://github.com/devrath/MediaAlchemySuite/assets/1456191/ead2ae21-3098-491c-9e58-0d8934f108c4">
+</div>
+
+* In this way we are passing the player in the `media session` and `media controller`
+* This `player` is implemented in the `ExoPlayer` and the `UI`
