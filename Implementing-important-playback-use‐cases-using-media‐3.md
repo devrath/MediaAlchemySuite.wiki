@@ -2,7 +2,7 @@
 
 | `Contents` |
 | ---------- |
-| [Foreground Playback]() |
+| [Foreground Playback](https://github.com/devrath/MediaAlchemySuite/wiki/Implementing-important-playback-use%E2%80%90cases-using-media%E2%80%903#foreground-playback) |
 | [Background Playback]() |
 
 </div>
@@ -38,3 +38,5 @@
 * We use the `ExoPlayer` instead of `Player`
 * Now by avoiding the need for a connector, the integration bugs were not possibly there.
 * So the `UI` will take the `player` and the `Session` will also take the `player`. The `ExoPlayer` will implement the `player` interface.
+
+# `Background playback`
