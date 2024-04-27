@@ -40,3 +40,19 @@
 * So the `UI` will take the `player` and the `Session` will also take the `player`. The `ExoPlayer` will implement the `player` interface.
 
 # `Background playback`
+
+### `What is the objective`
+* This involves enabling the player to play even if the activity is not in the foreground.
+
+### `Problems with the previous API`
+
+<div align="center">
+<img width="700" alt="overview" src="https://github.com/devrath/MediaAlchemySuite/assets/1456191/1bdd5d0f-2d6b-4376-a1eb-f82280459322">
+</div>
+
+* Here also observe we have two connectors
+  * Between `Player` and `MediaSession`
+  * Between `UI` and `MediaController`
+* so communication between the components is more complicated since lot of code is involved and might lead to bugs
+
+
