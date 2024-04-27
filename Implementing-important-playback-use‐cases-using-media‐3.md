@@ -2,8 +2,8 @@
 
 | `Contents` |
 | ---------- |
-| [Foreground Playback](https://github.com/devrath/MediaAlchemySuite/wiki/Implementing-important-playback-use%E2%80%90cases-using-media%E2%80%903#foreground-playback) |
-| [Background Playback]() |
+| [`Foreground Playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Implementing-important-playback-use%E2%80%90cases-using-media%E2%80%903#foreground-playback) |
+| [`Background Playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Implementing-important-playback-use%E2%80%90cases-using-media%E2%80%903#background-playback) |
 
 </div>
 
