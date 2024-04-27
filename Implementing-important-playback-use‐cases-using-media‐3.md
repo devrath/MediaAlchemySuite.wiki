@@ -1,8 +1,10 @@
 <div align="center">
+
 | `Contents` |
 | ---------- |
 | [Foreground Playback]() |
 | [Background Playback]() |
+
 </div>
 
 # `Foreground playback`
