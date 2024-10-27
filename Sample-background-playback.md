@@ -5,7 +5,7 @@
 
 * Here we prepare the `Exoplayer` instance
 * Pass its instance to the `MediaSession` and create a session instance
-* There is no need to handle the callbacks using the `connector` since its taken care by the library internally
+* There is no need to handle the callbacks using the `connector` since it is taken care of by the library internally
 ```kotlin
 // Prepare the player instance
 player = Exoplayer.Builder(context).build()
@@ -13,4 +13,10 @@ player = Exoplayer.Builder(context).build()
 mediaSession = MediaSession.Builder(context,player).build()
 ```
 
-### `Step-2` `-` `Connect the player with the session`
+### `Step-2` `-` `Connect MediaController in the UI into the MediaSession Service`
+
+* In the `Activity` where we will display the `UI`, We need to establish the link to the `session` in the `onStart()` method.
+```kotlin
+val sessionToken = SessionToken(/* ... */ PlayerService.class::java)
+mediaControllerFuture = MediaController.Builder(context, sessionToken).buildAsync()
+```
