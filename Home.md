@@ -7,3 +7,6 @@
   * [`Background Playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Implementing-important-playback-use%E2%80%90cases-using-media%E2%80%903#background-playback)
 * [`Sample background playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Sample-background-playback)
 * [`ExoPlayer Audio Features`](https://github.com/devrath/MediaAlchemySuite/wiki/ExoPlayer-Audio-Features)
+* [`Working with other apps`](https://github.com/devrath/MediaAlchemySuite/wiki/Working-with-other-apps)
+
+
