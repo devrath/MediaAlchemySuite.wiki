@@ -1,6 +1,6 @@
 * [`About`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Media%E2%80%903#about)
-* [`Primary Distinction`]()
-
+* [`Primary Distinction`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Media%E2%80%903#primary-distinction)
+* [`Media3 Exoplayer`]()
 
 
 
@@ -35,16 +35,4 @@
 * It adds additional properties like support for `streaming protocols`, default `audio` and `video` renderers.
 * It handles media buffering.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
+# `Media3 Exoplayer`
