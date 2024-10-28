@@ -1,7 +1,6 @@
 * [`About`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Media%E2%80%903#about)
 * [`Primary Distinction`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Media%E2%80%903#primary-distinction)
-* [`Media3 Exoplayer`]()
-
+* [`Media3 Exoplayer`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Media%E2%80%903#media3-exoplayer)
 
 
 # `About`
@@ -11,7 +10,6 @@
   * Powerful Customization.
   * Optimization based on device capabilities.
 * The optimizations are provided based on device fragmentation and compatibility scenarios are handled.
-
 
 
 # `Primary Distinction`
