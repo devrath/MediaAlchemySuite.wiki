@@ -1,4 +1,4 @@
-* [`About`]()
+* [`About`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Media%E2%80%903#about)
 * [`Primary Distinction`]()
 
 
