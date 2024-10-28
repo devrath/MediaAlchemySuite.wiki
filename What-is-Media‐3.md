@@ -34,3 +34,8 @@
 * It handles media buffering.
 
 # `Media3 Exoplayer`
+* `Media-3` is an app-level component allowing us to play `audio` and `video` files.
+* These files can be stored locally and played via the player. 
+* These can be kept in a remote location and streamed over the internet to your device.
+* `Media-3` provides `player interface` that provides basic functions like `play`, `pause`, `seek` and `display-information`
+
