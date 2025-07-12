@@ -96,4 +96,4 @@ MediaController | Can be used by system (e.g., lock screen) or your UI to send p
 <p><code inline="">MediaController</code> or <code inline="">MediaBrowser</code> clients (e.g., Google Assistant, Auto) can <strong>control</strong> or <strong>browse</strong> sessions depending on what your app supports.</p>
 </li>
 </ul>
-<p>Would you like a diagram showing this with arrows and labels?</p></body></html>
+</body></html>
