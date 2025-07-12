@@ -1,3 +1,8 @@
+<html><head></head><body><p><strong>If you’re using ExoPlayer 3 inside your app</strong> and <strong>another app (like YouTube) is also playing media</strong> at the same time.</p>
+
+<img width="500" alt="overview" src="https://github.com/user-attachments/assets/0f234490-0177-48f1-9fb6-8c63c8c5b13a">
+
+<hr>
 <h2>🎬 Your App: Playing Video with Media3 (ExoPlayer3)</h2>
 <p>You use the following key components:</p>
 
@@ -93,3 +98,4 @@ MediaController | Can be used by system (e.g., lock screen) or your UI to send p
 <p><code inline="">MediaController</code> or <code inline="">MediaBrowser</code> clients (e.g., Google Assistant, Auto) can <strong>control</strong> or <strong>browse</strong> sessions depending on what your app supports.</p>
 </li>
 </ul>
+<p>Would you like a diagram showing this with arrows and labels?</p></body></html>
