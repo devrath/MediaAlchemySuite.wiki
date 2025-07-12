@@ -1,12 +1,12 @@
 * [`What is Media‐3`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Media%E2%80%903)
 * [`Media‐3 Playback Components`](https://github.com/devrath/MediaAlchemySuite/wiki/Media%E2%80%903-Playback-Components)
+* [`Sample background playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Sample-background-playback)
 * [`Two players communicating using 2 media players`](https://github.com/devrath/MediaAlchemySuite/wiki/Two-players-communicating-using-2-media-players)
 * [`How traditional Media App Works and its problems`](https://github.com/devrath/MediaAlchemySuite/wiki/How-Traditional-media-app-works)
 * [`Solution to traditional approach`](https://github.com/devrath/MediaAlchemySuite/wiki/Solution-to-traditional-approach)
 * [`Implementing important playback use-cases using media-3`](https://github.com/devrath/MediaAlchemySuite/wiki/Implementing-important-playback-use%E2%80%90cases-using-media%E2%80%903)
   * [`Foreground Playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Implementing-important-playback-use%E2%80%90cases-using-media%E2%80%903#foreground-playback)
   * [`Background Playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Implementing-important-playback-use%E2%80%90cases-using-media%E2%80%903#background-playback)
-* [`Sample background playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Sample-background-playback)
 * [`ExoPlayer Audio Features`](https://github.com/devrath/MediaAlchemySuite/wiki/ExoPlayer-Audio-Features)
 * [`Working with other apps`](https://github.com/devrath/MediaAlchemySuite/wiki/Working-with-other-apps)
 
