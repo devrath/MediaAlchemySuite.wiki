@@ -30,3 +30,10 @@
 * It allows the user to navigate through the media in the app and select which item to play.
 * `MediaBrowser` implements both `Player` and the `MediaController` interfaces.
 * Client app such as `Android Auto` implements `MediaBrowser`. 
+
+### 🎛️ Player and Exoplayer in comparision
+
+| Class     | Description                                                                 | Implementation Note                                                                 |
+|-----------|-----------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| `Player`  | Interface that defines core media controls like play, pause, and seek.     | In Media3, it's a common API implemented by components like `MediaSession` and `MediaController`. |
+| `ExoPlayer` | Default implementation of the `Player` interface in Media3.                | Provides full playback capabilities and is highly customizable for advanced use cases. |
