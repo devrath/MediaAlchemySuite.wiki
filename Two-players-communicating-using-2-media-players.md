@@ -1,7 +1,5 @@
 <html><head></head><body><p><strong>If you’re using ExoPlayer 3 inside your app</strong> and <strong>another app (like YouTube) is also playing media</strong> at the same time.</p>
 
-<img width="500" alt="overview" src="https://github.com/user-attachments/assets/0f234490-0177-48f1-9fb6-8c63c8c5b13a">
-
 <hr>
 <h2>🎬 Your App: Playing Video with Media3 (ExoPlayer3)</h2>
 <p>You use the following key components:</p>
