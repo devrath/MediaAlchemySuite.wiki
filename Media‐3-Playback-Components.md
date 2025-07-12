@@ -1,9 +1,20 @@
-## `Playback Components`
+# `Playback Components`
 <div align="center">
 
 <img width="700" alt="overview" src="https://github.com/devrath/MediaAlchemySuite/assets/1456191/ee57325e-8f08-4cd4-a897-74be026853e5">
 
 </div>
+
+## `The media player`
+
+### 🎛️ Player and Exoplayer in comparison
+
+| Class     | Description                                                                 | Implementation Note                                                                 |
+|-----------|-----------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
+| `Player`  | Interface that defines core media controls like play, pause, and seek.     | In Media3, it's a common API implemented by components like `MediaSession` and `MediaController`. |
+| `ExoPlayer` | Default implementation of the `Player` interface in Media3.                | Provides full playback capabilities and is highly customizable for advanced use cases. |
+
+## `The media session`
 
 ### `Media Session Service`
 ![player2](https://github.com/devrath/MediaAlchemySuite/assets/1456191/a3ec92f5-cb1a-4a49-b049-2d27f3b0a135)
@@ -31,9 +42,9 @@
 * `MediaBrowser` implements both `Player` and the `MediaController` interfaces.
 * Client app such as `Android Auto` implements `MediaBrowser`. 
 
-### 🎛️ Player and Exoplayer in comparision
+## 🖥️ Media3 UI Components
 
-| Class     | Description                                                                 | Implementation Note                                                                 |
-|-----------|-----------------------------------------------------------------------------|--------------------------------------------------------------------------------------|
-| `Player`  | Interface that defines core media controls like play, pause, and seek.     | In Media3, it's a common API implemented by components like `MediaSession` and `MediaController`. |
-| `ExoPlayer` | Default implementation of the `Player` interface in Media3.                | Provides full playback capabilities and is highly customizable for advanced use cases. |
+| Class           | Description                                                              | Implementation Note                                                                                           |
+|----------------|--------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
+| `PlayerView`    | A default Android View to display video along with playback controls.    | Works with `ExoPlayer`, `MediaController`, or any custom `Player`. Provides a full-featured media UI.         |
+| `PlayerSurface` | A Jetpack Compose `@Composable` used purely for rendering video frames.  | Connects to any `Player`. Does **not** include controls. Supports resizing via `ContentScale`. Part of Media3 Compose UI utilities. |
