@@ -1,7 +1,4 @@
-## `Code`
-
-
----
+There are some options
 
 #### 1. **Font Size**
 
