@@ -4,6 +4,7 @@
 * [`What is Media‐3`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Media%E2%80%903)
 * [`Media‐3 Playback Components`](https://github.com/devrath/MediaAlchemySuite/wiki/Media%E2%80%903-Playback-Components)
 * [`Two players communicating using 2 media players`](https://github.com/devrath/MediaAlchemySuite/wiki/Two-players-communicating-using-2-media-players)
+* [`Difference Between Captions and Subtitles`](https://github.com/devrath/MediaAlchemySuite/wiki/Difference-Between-Captions-and-Subtitles)
 
 # `Older to newer API transition`
 * [`Sample background playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Sample-background-playback)
