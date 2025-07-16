@@ -1,1 +1,16 @@
-.
+## `Listing the list subtitles`
+
+```kotlin
+    @OptIn(UnstableApi::class)
+    fun listAvailableSubtitleLanguages(): List<String> {
+        val controller = _controllerState.value ?: return emptyList()
+        return controller.currentTracks.groups
+            .filter { it.type == C.TRACK_TYPE_TEXT }
+            .flatMap { group ->
+                (0 until group.length)
+                    .mapNotNull { index ->
+                        group.getTrackFormat(index).language
+                    }
+            }.distinct()
+    }
+```
