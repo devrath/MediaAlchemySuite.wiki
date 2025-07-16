@@ -14,3 +14,9 @@
             }.distinct()
     }
 ```
+* This `listAvailableSubtitleLanguages()` iterates over the media for all the languages available for subtitle tracks.
+* For example, if a video has English, Spanish, and French subtitles, this function would return a list like ["en", "es", "fr"]
+
+
+
+
