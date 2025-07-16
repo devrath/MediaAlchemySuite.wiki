@@ -16,5 +16,6 @@
 # `Features of ExoPlayer`
 * [`ExoPlayer Audio Features`](https://github.com/devrath/MediaAlchemySuite/wiki/ExoPlayer-Audio-Features)
 * [`Customising the Captions`](https://github.com/devrath/MediaAlchemySuite/wiki/Customising-the-Captions)
+* [`Switching the language of subtitles`](https://github.com/devrath/MediaAlchemySuite/wiki/Switching-the-language-of-subtitles)
 
 
