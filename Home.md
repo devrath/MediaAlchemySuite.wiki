@@ -20,5 +20,9 @@
 * [`Switching the language of subtitles`](https://github.com/devrath/MediaAlchemySuite/wiki/Switching-the-language-of-subtitles)
 * [`Switching the language of audio`](https://github.com/devrath/MediaAlchemySuite/wiki/Switching-the-language-of-audio)
 
+# `Live Streaming in ExoPlayer`
+* [`What is Live Streaming in ExoPlayer`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Live-Streaming-in-ExoPlayer)
+
+
 # `Performance optimisation`
 * [`Battery Consumption`](https://developer.android.com/media/media3/exoplayer/battery-consumption)
