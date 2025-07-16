@@ -19,4 +19,5 @@
 * [`Customising the Captions`](https://github.com/devrath/MediaAlchemySuite/wiki/Customising-the-Captions)
 * [`Switching the language of subtitles`](https://github.com/devrath/MediaAlchemySuite/wiki/Switching-the-language-of-subtitles)
 
-
+# `Performance optimisation`
+* [Battery Consumption](https://developer.android.com/media/media3/exoplayer/battery-consumption)
