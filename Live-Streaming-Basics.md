@@ -105,3 +105,12 @@ A live stream is not sent as a single continuous file; instead, they are sent as
 * The player continuously polls the manifest to check for new segments.
 * The manifest "slides" as new segments are added and old ones expire (live window behavior).
 * Adaptive Bitrate is handled by selecting the segment URL from a variant list.
+
+
+# 🎬 `HLS Playlist Types`
+Playlist Type | Description | Seekable? | Grows Over Time? | Ends?
+-- | -- | -- | -- | --
+VOD | Static, pre-recorded content | ✅ Yes | ❌ No | ✅ Yes
+EVENT | Like a live event with a defined beginning, but no end yet | ✅ Yes (from start) | ✅ Yes | ✅ Eventually
+LIVE | Truly live stream; shows only a sliding window of recent segments | 🔁 Only recent | ✅ Yes | ❌ No
+
