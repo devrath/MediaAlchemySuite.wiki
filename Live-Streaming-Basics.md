@@ -114,3 +114,16 @@ VOD | Static, pre-recorded content | ✅ Yes | ❌ No | ✅ Yes
 EVENT | Like a live event with a defined beginning, but no end yet | ✅ Yes (from start) | ✅ Yes | ✅ Eventually
 LIVE | Truly live stream; shows only a sliding window of recent segments | 🔁 Only recent | ✅ Yes | ❌ No
 
+# 📊 `Live vs VOD - Timelines & Seekability`
+
+Feature | VOD (Video on Demand) | Live Streaming
+-- | -- | --
+Timeline | Fixed, known from start to end | Dynamic, grows as time passes
+Seekability | Full seeking allowed (start ↔ end) | Limited seeking (within live window only)
+Live Window | Not applicable | Sliding window (e.g., last 3–5 mins)
+Start Position | User can start at any point | Usually starts at the live edge or behind by offset
+Duration | Known and static | Unknown, increases continuously
+Use Case | Movies, shows, recorded content | News, sports, events, webinars
+
+VOD: Like watching a downloaded movie — you control everything.
+Live: Like tuning into a TV channel — you’re limited to what's being broadcast now, with some ability to rewind if a live window exists.
