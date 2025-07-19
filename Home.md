@@ -25,6 +25,7 @@
 
 # `Live Streaming in ExoPlayer`
 * [`What is Live Streaming in ExoPlayer`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-Live-Streaming-in-ExoPlayer)
+* [`Detect and monitor Live Playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Detect-and-monitor-Live-Playback)
 
 # `Differences in streaming`
 * [`Progressive vs Live(Adaptive) Streaming`](https://github.com/devrath/MediaAlchemySuite/wiki/Progressive-vs-Live(Adaptive)-Streaming)
