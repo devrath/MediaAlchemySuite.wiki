@@ -125,5 +125,6 @@ Start Position | User can start at any point | Usually starts at the live edge o
 Duration | Known and static | Unknown, increases continuously
 Use Case | Movies, shows, recorded content | News, sports, events, webinars
 
-VOD: Like watching a downloaded movie — you control everything.
-Live: Like tuning into a TV channel — you’re limited to what's being broadcast now, with some ability to rewind if a live window exists.
+`VOD`: Like watching a downloaded movie — you control everything.
+
+`Live`: Like tuning into a TV channel — you’re limited to what's being broadcast now, with some ability to rewind if a live window exists.
