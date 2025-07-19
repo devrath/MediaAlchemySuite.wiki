@@ -45,7 +45,7 @@ DRM Support | FairPlay | Widevine, PlayReady
 Compatibility | Best on Apple devices | Broad cross-platform support
 
 
-# `Live Streaming with Segment Fetching`
+## `Live Streaming with Segment Fetching`
 ```kotlin
                  ┌──────────────────────────────┐
                  │     Live Video Source        │
@@ -82,7 +82,7 @@ Compatibility | Best on Apple devices | Broad cross-platform support
 
 ```
 
-# 📁 `Example Timeline (Live Window)`
+## 📁 `Example Timeline (Live Window)`
 ```kotlin
      Time ─────────────────────────────────────────▶
 
