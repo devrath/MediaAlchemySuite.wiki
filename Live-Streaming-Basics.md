@@ -45,3 +45,39 @@ DRM Support | FairPlay | Widevine, PlayReady
 Compatibility | Best on Apple devices | Broad cross-platform support
 
 
+# `Live Streaming with Segment Fetching`
+```kotlin
+                 ┌──────────────────────────────┐
+                 │     Live Video Source        │
+                 │  (e.g., Camera, Encoder)     │
+                 └────────────┬─────────────────┘
+                              │
+                              ▼
+        ┌────────────────────────────────────────────┐
+        │     1. Segmenter creates small chunks      │
+        │      (e.g., 6s .ts/.m4s segments)          │
+        └────────────┬───────────────────────────────┘
+                     │
+                     ▼
+        ┌────────────────────────────────────────────┐
+        │ 2. Manifest (.m3u8 or .mpd) updated        │
+        │    → Lists segment URLs                    │
+        └────────────┬───────────────────────────────┘
+                     │
+                     ▼
+        ┌────────────────────────────────────────────┐
+        │     3. Player downloads the manifest       │
+        └────────────┬───────────────────────────────┘
+                     │
+                     ▼
+        ┌────────────────────────────────────────────┐
+        │ 4. Player fetches the latest segment(s)    │
+        │    → Chooses bitrate based on bandwidth    │
+        └────────────┬───────────────────────────────┘
+                     │
+                     ▼
+        ┌────────────────────────────────────────────┐
+        │     5. Buffer + Decode + Display           │
+        └────────────────────────────────────────────┘
+
+```
