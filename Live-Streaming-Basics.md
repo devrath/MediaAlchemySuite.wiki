@@ -81,3 +81,17 @@ Compatibility | Best on Apple devices | Broad cross-platform support
         └────────────────────────────────────────────┘
 
 ```
+
+# 📁 `Example Timeline (Live Window)`
+```kotlin
+     Time ─────────────────────────────────────────▶
+
+          [Segment 100] [Segment 101] [Segment 102] ...
+          |   6 sec    |   6 sec     |   6 sec     |
+
+               ↑
+         Player is here (Live Edge)
+```
+* The player continuously polls the manifest to check for new segments.
+* The manifest "slides" as new segments are added and old ones expire (live window behavior).
+* Adaptive Bitrate is handled by selecting the segment URL from a variant list.
