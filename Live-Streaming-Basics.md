@@ -1,0 +1,47 @@
+# `How HLS (.m3u8) and DASH (.mpd) segment and deliver live video content:`
+## 🔄 `Core Concept: Segmented Streaming`
+* Both HLS(Http Live Streaming) and DASH(Dynamic Adaptive Streaming over Http) deliver live(on demand) content.
+* They do this by,
+  * Splitting the Live segment into small chunks(segments) of a few segments.
+  * Using the manifest to list these segments
+  * Using the player to adapt the bit-rate dynamically based on network conditions.  
+
+## 📺 `HLS (HTTP Live Streaming)`
+* Manifest File: .m3u8
+* Segment duration is 2-6 seconds.
+* Live streaming uses a sliding window playlist by continuously removing old segments & updating new segments available.
+* Adaptive bit rate uses the master playlist pointing to multiple variant playlists (different resolution).
+
+```kotlin
+#EXTM3U
+#EXT-X-TARGETDURATION:6
+#EXT-X-MEDIA-SEQUENCE:123
+#EXTINF:6.0,
+file123.ts
+#EXTINF:6.0,
+file124.ts
+```
+
+## 📦 `DASH (MPEG-DASH)`
+* Manifest file: .mpd
+* XML-based manifest file.
+* Live Streaming: Also supports sliding window for live edge control.
+* AdaptationSet: Defines tracks for different qualities (bitrate/resolution/codec)
+
+```kotlin
+<AdaptationSet mimeType="video/mp4" codecs="avc1.42E01E" bandwidth="500000">
+  <SegmentTemplate media="video_$Number$.m4s" startNumber="100" duration="2000"/>
+</AdaptationSet>
+```
+
+## `Differences in HLS and DASH`
+Feature | HLS | DASH
+-- | -- | --
+Manifest File Extension | .m3u8 | .mpd
+Segment Format | .ts, .aac, .m4s | .m4s
+Live Window Support | ✅ Sliding playlist | ✅ Sliding or timeline-based
+Bitrate Adaptation | Master playlist w/ variants | AdaptationSet in MPD
+DRM Support | FairPlay | Widevine, PlayReady
+Compatibility | Best on Apple devices | Broad cross-platform support
+
+
