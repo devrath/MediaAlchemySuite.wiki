@@ -44,6 +44,16 @@ Bitrate Adaptation | Master playlist w/ variants | AdaptationSet in MPD
 DRM Support | FairPlay | Widevine, PlayReady
 Compatibility | Best on Apple devices | Broad cross-platform support
 
+# `Segments`
+
+## 📦 `What are Segments (Chunks)?`
+A live stream is not sent as a single continuous file; instead, they are sent as smaller segments/chunks, usually 2 to 10 seconds long. 
+
+## 🧠 `Why Use Segments?`
+* ✅ Efficient delivery: Players can buffer small chunks quickly
+* 🌐 Adaptive bitrate: Player can switch between lower/higher quality between segments based on network speed.
+* 🔁 Seek & Rewind: Enables seeking within the live window.
+* 🧩 Caching & CDN: Makes it easier to cache content via CDNs.
 
 ## `Live Streaming with Segment Fetching`
 ```kotlin
