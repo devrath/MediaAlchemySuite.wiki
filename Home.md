@@ -32,6 +32,7 @@
 * [`Low‐Latency HLS DASH (LL‐HLS & LL‐DASH)`](https://github.com/devrath/MediaAlchemySuite/wiki/Low%E2%80%90Latency-HLS---DASH-(LL%E2%80%90HLS-&-LL%E2%80%90DASH))
 * [`Tradeoff between Latency and Buffer in the context of Live video`](https://github.com/devrath/MediaAlchemySuite/wiki/Tradeoff-between-Latency-and-Buffer-in-the-context-of-Live-video)
 * [`When does the player catch up to live`](https://github.com/devrath/MediaAlchemySuite/wiki/When-does-the-player-catch-up-to-live)
+* [`What would you do if your live stream starts buffering every 10 seconds?`](https://github.com/devrath/MediaAlchemySuite/wiki/What-would-you-do-if-your-live-stream-starts-buffering-every-10-seconds%3F)
 
 # `Error Handling & Recovery`
 * [`Retry or fallback logic for Segment not found and other errors`](https://github.com/devrath/MediaAlchemySuite/wiki/Retry-or-fallback-logic-for-Segment-not-found-and-other-errors)
