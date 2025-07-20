@@ -6,6 +6,7 @@
 * [`Two players communicating using 2 media players`](https://github.com/devrath/MediaAlchemySuite/wiki/Two-players-communicating-using-2-media-players)
 * [`Difference Between Captions and Subtitles`](https://github.com/devrath/MediaAlchemySuite/wiki/Difference-Between-Captions-and-Subtitles)
 * [`Track selection and concepts`](https://github.com/devrath/MediaAlchemySuite/wiki/Track-selection-and-concepts)
+* [`What is bitrate and bandwidth`](https://github.com/devrath/MediaAlchemySuite/wiki/What-is-bitrate-and-bandwidth)
 
 # `Older to newer API transition`
 * [`Sample background playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Sample-background-playback)
