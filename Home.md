@@ -29,6 +29,9 @@
 * [`Detect and monitor Live Playback`](https://github.com/devrath/MediaAlchemySuite/wiki/Detect-and-monitor-Live-Playback)
 * [`Low‐Latency HLS DASH (LL‐HLS & LL‐DASH)`](https://github.com/devrath/MediaAlchemySuite/wiki/Low%E2%80%90Latency-HLS---DASH-(LL%E2%80%90HLS-&-LL%E2%80%90DASH))
 
+# `Error Handling & Recovery`
+* [`Retry or fallback logic for Segment not found and other errors`](https://github.com/devrath/MediaAlchemySuite/wiki/Retry-or-fallback-logic-for-Segment-not-found-and-other-errors)
+
 # `Differences in streaming`
 * [`Progressive vs Live(Adaptive) Streaming`](https://github.com/devrath/MediaAlchemySuite/wiki/Progressive-vs-Live(Adaptive)-Streaming)
 
