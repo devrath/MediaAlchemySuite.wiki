@@ -32,6 +32,7 @@
 # `Error Handling & Recovery`
 * [`Retry or fallback logic for Segment not found and other errors`](https://github.com/devrath/MediaAlchemySuite/wiki/Retry-or-fallback-logic-for-Segment-not-found-and-other-errors)
 * [`Buffering the player when needed`](https://github.com/devrath/MediaAlchemySuite/wiki/Buffering-the-player-when-needed)
+* [`Network switch ‐ Seamless bitrate adaptation during poor connectivity`](https://github.com/devrath/MediaAlchemySuite/wiki/Network-switch-%E2%80%90--Seamless-bitrate-adaptation-during-poor-connectivity.)
 
 # `Differences in streaming`
 * [`Progressive vs Live(Adaptive) Streaming`](https://github.com/devrath/MediaAlchemySuite/wiki/Progressive-vs-Live(Adaptive)-Streaming)
