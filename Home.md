@@ -31,6 +31,7 @@
 
 # `Error Handling & Recovery`
 * [`Retry or fallback logic for Segment not found and other errors`](https://github.com/devrath/MediaAlchemySuite/wiki/Retry-or-fallback-logic-for-Segment-not-found-and-other-errors)
+* [`Buffering the player when needed`](https://github.com/devrath/MediaAlchemySuite/wiki/Buffering-the-player-when-needed)
 
 # `Differences in streaming`
 * [`Progressive vs Live(Adaptive) Streaming`](https://github.com/devrath/MediaAlchemySuite/wiki/Progressive-vs-Live(Adaptive)-Streaming)
