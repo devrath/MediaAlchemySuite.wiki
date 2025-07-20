@@ -39,6 +39,9 @@
 * [`Buffering the player when needed`](https://github.com/devrath/MediaAlchemySuite/wiki/Buffering-the-player-when-needed)
 * [`Network switch ‐ Seamless bitrate adaptation during poor connectivity`](https://github.com/devrath/MediaAlchemySuite/wiki/Network-switch-%E2%80%90--Seamless-bitrate-adaptation-during-poor-connectivity.)
 
+# `Analytics`
+* [`Analytics Goals`](https://github.com/devrath/MediaAlchemySuite/wiki/Analytics-Goals)
+
 # `Differences in streaming`
 * [`Progressive vs Live(Adaptive) Streaming`](https://github.com/devrath/MediaAlchemySuite/wiki/Progressive-vs-Live(Adaptive)-Streaming)
 
